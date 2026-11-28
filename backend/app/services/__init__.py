@@ -5,6 +5,8 @@ from app.services.base import BaseModuleService
 from app.services.apiary_site import ApiarySiteService
 from app.services.colony import ColonyService
 from app.services.migration import MigrationService
+from app.services.migration_window import MigrationWindowService
+from app.services.migration_waitlist import MigrationWaitlistService
 from app.services.floral_period import FloralPeriodService
 from app.services.disease_ctrl import DiseaseCtrlService
 from app.services.honey_extract import HoneyExtractService
@@ -25,6 +27,8 @@ SERVICES: dict[str, BaseModuleService] = {
     "apiary_site": ApiarySiteService(),
     "colony": ColonyService(),
     "migration": MigrationService(),
+    "migration_window": MigrationWindowService(),
+    "migration_waitlist": MigrationWaitlistService(),
     "floral_period": FloralPeriodService(),
     "disease_ctrl": DiseaseCtrlService(),
     "honey_extract": HoneyExtractService(),
